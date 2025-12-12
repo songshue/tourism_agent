@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>旅游智能助手</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>旅游智能助手</h1>
+            <p>为您提供个性化的旅游推荐服务</p>
+        </header>
+
+        <main>
+            <!-- 左侧偏好设置区域 -->
+            <aside class="preferences-section">
+                <h2>偏好设置</h2>
+                <div class="preferences-grid">
+                    <div class="preference-item">
+                        <label for="attractionType">景点类型：</label>
+                        <select id="attractionType">
+                            <option value="">请选择</option>
+                            <option value="历史文化">历史文化</option>
+                            <option value="自然风光">自然风光</option>
+                            <option value="主题乐园">主题乐园</option>
+                            <option value="美食">美食</option>
+                            <option value="购物">购物</option>
+                            <option value="综合">综合</option>
+                        </select>
+                    </div>
+                    <div class="preference-item">
+                        <label for="budget">预算范围（元）：</label>
+                        <input type="range" id="budget" min="0" max="3000" value="1000" step="100">
+                        <span id="budgetValue">1000</span>
+                    </div>
+                    <div class="preference-item">
+                        <label>特殊需求：</label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" value="无障碍设施">无障碍设施</label>
+                            <label><input type="checkbox" value="适合家庭">适合家庭</label>
+                            <label><input type="checkbox" value="宠物友好">宠物友好</label>
+                            <label><input type="checkbox" value="免费">免费</label>
+                        </div>
+                    </div>
+                </div>
+                <button id="savePreferencesBtn" class="btn-secondary">保存偏好</button>
+
+                <!-- 反馈区域 -->
+                <div class="feedback-section">
+                    <h2>反馈</h2>
+                    <div class="feedback-buttons">
+                        <button id="acceptBtn" class="btn-positive">接受推荐</button>
+                        <button id="rejectBtn" class="btn-negative">拒绝推荐</button>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- 右侧主要内容区域 -->
+            <div class="main-content">
+                <!-- 中上结果展示区域 -->
+                <section class="results-section">
+                    <h2>推荐结果</h2>
+                    <div id="chatHistory" class="chat-history">
+                        <!-- 聊天记录将在这里显示 -->
+                    </div>
+                </section>
+
+                <!-- 下方输入区域 -->
+                <section class="input-section">
+                    <h2>您想去哪里旅游？</h2>
+                    <div class="input-group">
+                        <textarea id="userInput" placeholder="请输入您的旅游目的地或查询需求..." rows="3"></textarea>
+                        <button id="sendBtn" class="btn-primary">发送</button>
+                    </div>
+                </section>
+
+
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 旅游智能助手. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
